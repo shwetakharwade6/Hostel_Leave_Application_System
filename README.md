@@ -64,9 +64,7 @@ Students can apply for leave, track their application status, and receive update
 
 ## Project Links
 
-- **Live Demo:** https://hostel-leave-application-system.onrender.com
 - **GitHub:** https://github.com/shwetakharwade6/Hostel_Leave_Application_System
-- **Portfolio:** https://shwetakharwade6.github.io/portfolio/
 
 ## Future Enhancements
 
@@ -75,11 +73,6 @@ Students can apply for leave, track their application status, and receive update
 - Advanced Application Tracking.
 - Mobile-Friendly Interface.
 
-## Author
-
-**Shweta Dnyaneshwar Kharwade**
-
-BCA Graduate | MCA Student
 
 - **Portfolio:** https://shwetakharwade6.github.io/portfolio/
 - **GitHub:** https://github.com/shwetakharwade6
