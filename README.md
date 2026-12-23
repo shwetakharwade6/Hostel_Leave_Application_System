@@ -74,10 +74,7 @@ Students can apply for leave, track their application status, and receive update
 - Mobile-Friendly Interface.
 
 
-- **Portfolio:** https://shwetakharwade6.github.io/portfolio/
-- **GitHub:** https://github.com/shwetakharwade6
-- **Email:** shwetakharwade0@gmail.com
 
 ---
 
-*Developed as an academic full-stack web development project.*
+
